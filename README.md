@@ -81,19 +81,6 @@ const mark = {
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-## 🚀 Featured Project: Dentality
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-
-A full-stack platform for dental clinics, with two sides:
-
-- **Patient website:** see which dentist is free and book in a few taps.
-- **Clinic portal:** admins, dentists, and front desk run the day from one place, covering approvals, treatments, billing, prescriptions, inventory, and reports.
-- **Live updates** across the system, **mobile-friendly** layouts, and built to run on **low-cost hosting**.
-
 ## 📊 GitHub Stats
 
 <p align="center">
