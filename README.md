@@ -1,27 +1,29 @@
-<h1 align="center">Hi, I'm Wachi!</h1>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/haiszze">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=520&lines=Computer+Engineer;Full-stack+Developer;Angular+%7C+React+%7C+ASP.NET;Building+things+that+ship" alt="Typing SVG" />
-  </a>
-</p>
+<a href="https://markcanubas.site">
+  <img src="./assets/banner.svg" alt="Wachi, full-stack developer and computer engineer" width="100%" />
+</a>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=haiszze&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-  <a href="https://github.com/haiszze?tab=followers"><img src="https://img.shields.io/github/followers/haiszze?style=flat&logo=github&label=Followers" alt="followers" /></a>
-</p>
+<a href="https://github.com/haiszze">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=20&pause=1200&color=ECE6DC&center=true&vCenter=true&width=520&lines=Hi,+I'm+Wachi!;Computer+Engineer;Full-stack+Developer;Angular+%7C+React+%7C+ASP.NET;Currently+building+Dentality" alt="Typing SVG" />
+</a>
 
-<p align="center">
-  <a href="https://markcanubas.site"><img src="https://img.shields.io/badge/Portfolio-markcanubas.site-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:Canubasmarkroland6@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<img src="https://komarev.com/ghpvc/?username=haiszze&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+<a href="https://github.com/haiszze?tab=followers"><img src="https://img.shields.io/github/followers/haiszze?style=flat&logo=github&label=Followers" alt="followers" /></a>
+<a href="https://markcanubas.site"><img src="https://img.shields.io/badge/Portfolio-markcanubas.site-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:Canubasmarkroland6@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+
+**[About](#about-me) · [Journey](#my-coding-journey) · [Stack](#tech-stack) · [3D Contributions](#contributions-in-3d) · [Stats](#github-stats)**
+
+</div>
 
 ---
 
 ## About Me
 
 ```ts
-const mark = {
+const wachi = {
+  name: "Mark 'Wachi' Canubas",
   location: "Philippines 🇵🇭",
   education: "BS Computer Engineering, De La Salle University Dasmariñas",
   certification: "CCNA: Switching, Routing, and Wireless Essentials",
@@ -32,19 +34,50 @@ const mark = {
 };
 ```
 
+<!--
+  Optional: pin Dentality here if the repo is public. Replace REPO, then uncomment.
+  <a href="https://github.com/haiszze/REPO"><img src="https://github-readme-stats.vercel.app/api/pin/?username=haiszze&repo=REPO&theme=tokyonight&hide_border=true" alt="Dentality" /></a>
+-->
+
 ## My Coding Journey
 
-| Stage | What I explored |
-| --- | --- |
-| **Foundations** | Computer Engineering at DLSU-D: data structures and algorithms, operating systems, database systems, and software engineering |
-| **Low-code and workflows** | Built a warehouse management app with AppSheet and Google Sheets, my first taste of turning a real process into software |
-| **Frontend and mobile** | Went deep on Angular, Ionic, and Capacitor, plus React and Next.js with Tailwind CSS and shadcn/ui |
-| **Backend** | Worked with C# and ASP.NET, then Node.js, Express, MongoDB, and Supabase |
-| **Full-stack** | Designing and building complete products end to end, like Dentality |
+<sub>Click a stage to expand it.</sub>
+
+<details>
+<summary><b>1. Foundations</b></summary>
+<br />
+Computer Engineering at DLSU-D: data structures and algorithms, operating systems, database systems, and software engineering.
+</details>
+
+<details>
+<summary><b>2. Low-code and workflows</b></summary>
+<br />
+Built a warehouse management app with AppSheet and Google Sheets, my first taste of turning a real process into software.
+</details>
+
+<details>
+<summary><b>3. Frontend and mobile</b></summary>
+<br />
+Went deep on Angular, Ionic, and Capacitor, plus React and Next.js with Tailwind CSS and shadcn/ui.
+</details>
+
+<details>
+<summary><b>4. Backend</b></summary>
+<br />
+Worked with C# and ASP.NET, then Node.js, Express, MongoDB, and Supabase.
+</details>
+
+<details>
+<summary><b>5. Full-stack</b></summary>
+<br />
+Designing and building complete products end to end, like Dentality.
+</details>
 
 ## Tech Stack
 
-**Languages**
+<details open>
+<summary><b>Languages</b></summary>
+<br />
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -53,7 +86,11 @@ const mark = {
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Frontend**
+</details>
+
+<details open>
+<summary><b>Frontend</b></summary>
+<br />
 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -62,14 +99,22 @@ const mark = {
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
 
-**Mobile**
+</details>
+
+<details open>
+<summary><b>Mobile</b></summary>
+<br />
 
 ![Expo](https://img.shields.io/badge/Expo-3880FF?style=for-the-badge&logo=expo&logoColor=white)
 ![NativeWind](https://img.shields.io/badge/NativeWind-3880FF?style=for-the-badge&logo=nativewind&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white)
 ![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
 
-**Backend and Database**
+</details>
+
+<details open>
+<summary><b>Backend and Database</b></summary>
+<br />
 
 ![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -78,7 +123,11 @@ const mark = {
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
 
-**Tools and Platforms**
+</details>
+
+<details open>
+<summary><b>Tools and Platforms</b></summary>
+<br />
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -89,7 +138,13 @@ const mark = {
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
+</details>
 
+## Contributions in 3D
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
+</p>
 
 ## GitHub Stats
 
