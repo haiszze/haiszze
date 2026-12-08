@@ -98,7 +98,7 @@ A full-stack platform for dental clinics, with two sides:
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=haiszze&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=haiszze&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://raw.githubusercontent.com/haiszze/haiszze/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages" />
 </p>
 
 <p align="center">
@@ -106,7 +106,11 @@ A full-stack platform for dental clinics, with two sides:
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=haiszze&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haiszze/haiszze/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haiszze/haiszze/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/haiszze/haiszze/output/github-snake.svg" />
+  </picture>
 </p>
 
 ---
