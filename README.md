@@ -97,7 +97,7 @@ A full-stack platform for dental clinics, with two sides:
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=haiszze&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://raw.githubusercontent.com/haiszze/haiszze/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
   <img height="170" src="https://raw.githubusercontent.com/haiszze/haiszze/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages" />
 </p>
 
