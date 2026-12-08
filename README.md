@@ -39,40 +39,6 @@ const wachi = {
   <a href="https://github.com/haiszze/REPO"><img src="https://github-readme-stats.vercel.app/api/pin/?username=haiszze&repo=REPO&theme=tokyonight&hide_border=true" alt="Dentality" /></a>
 -->
 
-## My Coding Journey
-
-<sub>Click a stage to expand it.</sub>
-
-<details>
-<summary><b>1. Foundations</b></summary>
-<br />
-Computer Engineering at DLSU-D: data structures and algorithms, operating systems, database systems, and software engineering.
-</details>
-
-<details>
-<summary><b>2. Low-code and workflows</b></summary>
-<br />
-Built a warehouse management app with AppSheet and Google Sheets, my first taste of turning a real process into software.
-</details>
-
-<details>
-<summary><b>3. Frontend and mobile</b></summary>
-<br />
-Went deep on Angular, Ionic, and Capacitor, plus React and Next.js with Tailwind CSS and shadcn/ui.
-</details>
-
-<details>
-<summary><b>4. Backend</b></summary>
-<br />
-Worked with C# and ASP.NET, then Node.js, Express, MongoDB, and Supabase.
-</details>
-
-<details>
-<summary><b>5. Full-stack</b></summary>
-<br />
-Designing and building complete products end to end, like Dentality.
-</details>
-
 ## Tech Stack
 
 <details open>
