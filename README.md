@@ -68,7 +68,7 @@ const mark = {
 ![Expo UI](https://shields.io)
 ![NativeWind](https://shields.io)
 ![SwiftUI](https://shields.io)
-![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
+![Ionic](https://shields.io)
 
 **Backend and Database**
 
