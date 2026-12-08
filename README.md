@@ -1,6 +1,10 @@
 <div align="center">
 
 <a href="https://markcanubas.site">
+  <img src="./assets/banner.svg" alt="Wachi, full-stack developer and computer engineer" width="100%" />
+</a>
+
+<a href="https://markcanubas.site">
   <img src="" alt="Wachi, full-stack developer and computer engineer" width="100%" />
 </a>
 
