@@ -8,6 +8,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=20&pause=1200&color=ECE6DC&center=true&vCenter=true&width=520&lines=Hi,+I'm+Wachi!;Computer+Engineer;Full-stack+Developer;Angular+%7C+React+%7C+ASP.NET;Currently+building+Dentality" alt="Typing SVG" />
 </a>
 
+</br>
+
 <img src="https://komarev.com/ghpvc/?username=haiszze&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
 <a href="https://github.com/haiszze?tab=followers"><img src="https://img.shields.io/github/followers/haiszze?style=flat&logo=github&label=Followers" alt="followers" /></a>
 <a href="https://markcanubas.site"><img src="https://img.shields.io/badge/Portfolio-markcanubas.site-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
