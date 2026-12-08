@@ -4,10 +4,6 @@
   <img src="./assets/banner.svg" alt="Wachi, full-stack developer and computer engineer" width="100%" />
 </a>
 
-<a href="https://markcanubas.site">
-  <img src="" alt="Wachi, full-stack developer and computer engineer" width="100%" />
-</a>
-
 <a href="https://github.com/haiszze">
   <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=20&pause=1200&color=ECE6DC&center=true&vCenter=true&width=520&lines=Hi,+I'm+Wachi!;Computer+Engineer;Full-stack+Developer;Angular+%7C+React+%7C+ASP.NET;Currently+building+Dentality" alt="Typing SVG" />
 </a>
