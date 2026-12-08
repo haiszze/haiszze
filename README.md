@@ -13,8 +13,6 @@
 <a href="https://markcanubas.site"><img src="https://img.shields.io/badge/Portfolio-markcanubas.site-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:Canubasmarkroland6@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
-**[About](#about-me) · [Journey](#my-coding-journey) · [Stack](#tech-stack) · [3D Contributions](#contributions-in-3d) · [Stats](#github-stats)**
-
 </div>
 
 ---
