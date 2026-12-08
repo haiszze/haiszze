@@ -18,7 +18,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 ```ts
 const mark = {
@@ -32,7 +32,7 @@ const mark = {
 };
 ```
 
-## 🛣️ My Coding Journey
+## My Coding Journey
 
 | Stage | What I explored |
 | --- | --- |
@@ -42,7 +42,7 @@ const mark = {
 | **Backend** | Worked with C# and ASP.NET, then Node.js, Express, MongoDB, and Supabase |
 | **Full-stack** | Designing and building complete products end to end, like Dentality |
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -91,7 +91,7 @@ const mark = {
 
 
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img height="170" src="https://raw.githubusercontent.com/haiszze/haiszze/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
