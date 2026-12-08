@@ -5,7 +5,7 @@
 </a>
 
 <a href="https://github.com/haiszze">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=20&pause=1200&color=ECE6DC&center=true&vCenter=true&width=520&lines=Hi,+I'm+Wachi!;Computer+Engineer;Full-stack+Developer;Angular+%7C+React+%7C+ASP.NET;Currently+building+Dentality" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=20&pause=1200&color=ECE6DC&center=true&vCenter=true&width=520&lines=Hi,+I'm+Wachi!;Computer+Engineer;Full-stack+Developer;Angular+%7C+React+%7C+ASP.NET;" alt="Typing SVG" />
 </a>
 
 </br>
@@ -29,7 +29,6 @@ const wachi = {
   certification: "CCNA: Switching, Routing, and Wireless Essentials",
   focus: ["Full-stack web", "Mobile apps", "Clean, maintainable code"],
   stack: ["TypeScript", "Angular", "React", "Next.js", "ASP.NET", "Node.js"],
-  currentlyBuilding: "Dentality",
   askMeAbout: ["Angular", "ASP.NET", "React / Next.js", "TypeScript"],
 };
 ```
